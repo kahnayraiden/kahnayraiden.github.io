@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thu Chi Backup</title>
+<style>
+body{font:16px/1.6 -apple-system,"Segoe UI",sans-serif;color:#1C1B19;background:#F6F4EF;max-width:640px;margin:0 auto;padding:40px 20px}
+a{color:inherit}h1{font-size:28px;margin:0 0 8px}h2{font-size:18px;margin:28px 0 4px}
+</style>
+</head>
+<body>
+<h1>Thu Chi Backup</h1>
+<p>Thu Chi Backup is the backup component of a self-hosted, private expense-tracking app run by one person for their own household. It is not a commercial service and is not open to the public.</p>
+
+<h2>What it does</h2>
+<p>Once a night, the app encrypts a copy of its own database on the owner's server and uploads the encrypted file to a folder in the owner's Google Drive. If the server fails, the owner can restore the app from that file.</p>
+
+<h2>How it uses Google Drive</h2>
+<p>The app requests a single permission, <code>drive.file</code>, which only covers files the app itself creates. It cannot see any other file in the Drive. Only the owner connects a Google account; other people in the household never need to.</p>
+
+<h2>Links</h2>
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="https://github.com/kahnayraiden/kahnayraiden.github.io/issues">Contact</a></p>
+</body>
+</html>
